@@ -35,6 +35,24 @@ order: 4
 
   <section class="about-section">
     <h2>Projects<span>.</span></h2>
+    <div class="about-timeline">
+      <article class="about-timeline-item">
+        <time>2026.5 ~ 2026.11</time>
+        <div><h3>LLM 기반 보안 에이전트의 우회 공격(Jailbreak) 시나리오 개발 및 방어 프레임워크 구축</h3></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <h2>Competitions<span>.</span></h2>
+    <div class="about-timeline">
+      <article class="about-timeline-item">
+        <div><h3>2026 제11회 SW코딩경시대회</h3><p>3등</p></div>
+      </article>
+      <article class="about-timeline-item">
+        <div><h3>제4회 정보보호 학술제 (프로젝트 분야)</h3><p>우수상</p></div>
+      </article>
+    </div>
   </section>
 
   <section class="about-section">
